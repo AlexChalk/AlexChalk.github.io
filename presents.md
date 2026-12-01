@@ -30,11 +30,7 @@ Frank and Oak is a Montréal-based clothing company. I like their clothes, but I
 
 #### Socks
 
-Socks are always welcome, and I am partial to a pricey brand called Darn Tough. I'm a men's size medium, and my preferred sock style is micro crew. You can choose me a nice (but subtle) design and ship it to me from [their website][darn-tough-link].
-
-#### Cordless Vacuum
-
-I'd like a cordless stick vacuum. I mostly trust [The Wirecutter][wirecutter-cordless-vacuum-link] for this sort of purchase, which means the model I'm after is the Ryobi 18V One+ HP (but check the link to make sure it's still recommended). It's sold exclusively via [Home Depot][ryobi-link]—please get the model that comes with a charger.
+Socks are always welcome, and I am partial to a pricey brand called Darn Tough. I'm a men's size medium, and my preferred sock style is micro crew. You can choose me a nice (but subtle) design and ship it to me from [their website][darn-tough-link]. Just please don't get me one of their gift cards, as they don't work in Canada.
 
 #### Books
 
