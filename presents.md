@@ -30,7 +30,7 @@ Frank and Oak is a Montréal-based clothing company. I like their clothes, but I
 
 #### Socks
 
-Socks are always welcome, and I am partial to a pricey brand called Darn Tough. I'm a men's size medium, and my preferred sock style is micro crew. You can choose me a nice (but subtle) design and ship it to me from [their website][darn-tough-link]. Just please don't get me one of their gift cards, as they don't work in Canada.
+Socks are always welcome, and I am partial to a pricey brand called Darn Tough. I'm a men's size medium, and my preferred sock style is micro crew. You can choose me a nice (but subtle) design and ship it to me from [their website][darn-tough-link]. Just don't get me one of their gift cards, as they don't work in Canada.
 
 #### Books
 
